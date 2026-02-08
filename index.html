@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang chủ bài tập JS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <a href="#tab">Tab View</a>
+    <a href="#accordion">Accordion</a>
+    <a href="#password">Password</a>
+    <a href="#parallax">Parallax</a>
+    <a href="#bmi">BMI</a>
+</nav>
+
+<!-- 1. TAB VIEW -->
+<section id="tab">
+    <h2>1. Tạo Tab View</h2>
+    <button onclick="openTab('tab1')">Tab 1</button>
+    <button onclick="openTab('tab2')">Tab 2</button>
+
+    <div id="tab1" class="tab-content">Nội dung Tab 1</div>
+    <div id="tab2" class="tab-content">Nội dung Tab 2</div>
+</section>
+
+<!-- 2. ACCORDION -->
+<section id="accordion">
+    <h2>2. Accordion đơn giản</h2>
+    <button onclick="toggleAccordion('acc1')">Mở / Đóng</button>
+    <div id="acc1" class="accordion-content">
+        <p>Nội dung Accordion</p>
+    </div>
+</section>
+
+<!-- 3. PASSWORD -->
+<section id="password">
+    <h2>3. Kiểm tra mật khẩu khớp</h2>
+    <form id="reg-form">
+        <input type="password" id="pass1" placeholder="Mật khẩu">
+        <input type="password" id="pass2" placeholder="Nhập lại mật khẩu">
+        <button type="submit">Đăng ký</button>
+        <p id="error-msg"></p>
+    </form>
+</section>
+
+<!-- 4. PARALLAX -->
+<section id="parallax">
+    <h2>4. Hiệu ứng Parallax</h2>
+    <div id="parallax-bg"></div>
+    <p>Cuộn trang để thấy hiệu ứng</p>
+</section>
+
+<!-- 5. BMI -->
+<section id="bmi">
+    <h2>5. Tính chỉ số BMI</h2>
+    <input type="number" id="weight" placeholder="Cân nặng (kg)">
+    <input type="number" id="height" placeholder="Chiều cao (m)">
+    <button onclick="calculateBMI()">Tính BMI</button>
+    <p id="bmi-result"></p>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 200vh; /* đảm bảo có scroll */
+}
+
+nav {
+    background: #222;
+    padding: 12px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+section {
+    padding: 40px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* TAB */
+.tab-content {
+    display: none;
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #aaa;
+}
+
+/* ACCORDION */
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+/* PARALLAX */
+#parallax-bg {
+    height: 100px;
+    background: url("https://picsum.photos/1200/800") center / cover;
+}
+
+/* PASSWORD */
+#error-msg {
+    color: red;
+}
